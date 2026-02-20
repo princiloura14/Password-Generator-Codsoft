@@ -2,7 +2,7 @@
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue.svg)
 ![License](https://img.shields.io/badge/License-MIT-green.svg)
-![Status](https://img.shields.io/badge/Status-Active-success.svg
+![Status](https://img.shields.io/badge/Status-Active-success.svg)
 
 A simple yet powerful Password Generator built using Python.
 This application generates strong and random passwords based on the user-defined length, combining letters, numbers, and special characters to enhance security.
